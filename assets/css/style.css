@@ -755,3 +755,23 @@ a.canale:hover{border-color:var(--indaco);background:#fff}
 .brand small{white-space:nowrap}
 @media (max-width:480px){.brand{gap:10px}.brand svg{width:40px;height:40px}.brand span{font-size:17px;letter-spacing:.16em}.brand small{font-size:9.5px;letter-spacing:.12em}}
 @media (max-width:480px){.hero-cta{gap:10px}.hero-cta .btn{padding:15px 18px}}
+
+/* popup newsletter (home) */
+.pop-news{border:0;padding:0;margin:auto;width:min(880px,calc(100% - 32px));max-height:calc(100% - 32px);border-radius:26px;overflow:hidden;background:var(--indaco);color:#fff;display:none;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);opacity:0;transform:translateY(18px) scale(.98);transition:opacity .3s,transform .3s}
+.pop-news[open]{display:grid}
+.pop-news.aperto{opacity:1;transform:none}
+.pop-news::backdrop{background:rgba(29,43,69,.55);backdrop-filter:blur(3px)}
+.pop-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.pop-corpo{position:relative;padding:clamp(36px,5vw,56px);overflow:hidden}
+.pop-corpo>*{position:relative}
+.pop-mark{position:absolute!important;right:-90px;bottom:-110px;width:300px;height:300px;color:var(--ocra);opacity:.18;pointer-events:none}
+.pop-corpo .occhiello{color:var(--ocra)}
+.pop-corpo h2{font:400 clamp(1.7rem,2.8vw,2.4rem)/1.15 var(--display);margin:0;text-wrap:balance}
+.pop-corpo>p{margin:14px 0 26px;opacity:.82}
+.pop-chiudi{position:absolute;top:16px;right:16px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;z-index:1}
+.pop-chiudi:hover{background:rgba(255,255,255,.12)}
+.pop-chiudi svg{width:20px;height:20px}
+.pop-dopo{margin-top:18px;background:none;border:0;padding:4px 0;color:#fff;opacity:.7;font:inherit;font-size:15.5px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.pop-dopo:hover{opacity:1}
+@media (max-width:700px){.pop-news{grid-template-columns:1fr}.pop-foto{height:150px}.pop-corpo{padding:32px 22px 28px}.pop-chiudi{top:12px;right:12px;background:rgba(29,43,69,.6);border-color:rgba(255,255,255,.6)}}
+@media (prefers-reduced-motion:reduce){.pop-news{transition:none}}

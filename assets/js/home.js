@@ -79,3 +79,23 @@ document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
 (()=>{const st=$("#modiStack");if(!st)return;const cs=[...st.querySelectorAll(".modo")];
  const act=c=>cs.forEach(x=>x.classList.toggle("on",x===c));
  cs.forEach(c=>{c.addEventListener("mouseenter",()=>act(c));c.addEventListener("focusin",()=>act(c));c.addEventListener("click",()=>act(c))});})();
+
+/* popup newsletter: compare poco dopo il caricamento della home.
+   Non ricompare per 14 giorni dopo la chiusura, mai più dopo l'iscrizione (memoria nel browser del visitatore). */
+(()=>{const d=$("#popNews");if(!d||!d.showModal)return;
+  const K="sa-popup-news",GIORNI=14;
+  const leggi=()=>{try{return JSON.parse(localStorage.getItem(K)||"null")}catch{return null}};
+  const scrivi=v=>{try{localStorage.setItem(K,JSON.stringify(v))}catch{}};
+  const st=leggi();
+  if(st&&(st.iscritto||Date.now()-st.chiuso<GIORNI*864e5))return;
+  const chiudi=()=>{d.classList.remove("aperto");setTimeout(()=>d.close(),300)};
+  d.addEventListener("close",()=>{if(!(leggi()||{}).iscritto)scrivi({chiuso:Date.now()})});
+  d.querySelector(".pop-chiudi").addEventListener("click",chiudi);
+  d.querySelector(".pop-dopo").addEventListener("click",chiudi);
+  d.addEventListener("click",e=>{if(e.target===d)chiudi()});
+  d.querySelector("#popNewsForm").addEventListener("submit",e=>{e.preventDefault();scrivi({iscritto:true});
+    const f=e.target;f.querySelector("small").textContent="Grazie! Ci sentiamo alla prossima mail.";f.querySelector(".campo").hidden=true;d.querySelector(".pop-dopo").hidden=true;setTimeout(chiudi,2200)});
+  /* anche l'iscrizione dal box in fondo alla pagina conta */
+  document.querySelectorAll(".chiusura .news").forEach(f=>f.addEventListener("submit",()=>scrivi({iscritto:true})));
+  setTimeout(()=>{if(document.querySelector("dialog[open]"))return;d.showModal();requestAnimationFrame(()=>d.classList.add("aperto"))},1500);
+})();

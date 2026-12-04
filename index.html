@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=11">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
 </head>
 <body>
 
@@ -290,9 +290,27 @@
 </footer>
 
 
+<!-- POPUP NEWSLETTER (compare al caricamento; logica in fondo a home.js) -->
+<dialog class="pop-news" id="popNews" aria-labelledby="popNews-t">
+  <button class="pop-chiudi" type="button" aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <div class="pop-foto"><img src="assets/img/gal-sahara-dune.jpg" alt="" loading="lazy"></div>
+  <div class="pop-corpo">
+    <svg class="pop-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="occhiello">Newsletter</span>
+    <h2 id="popNews-t">Ispirazioni di viaggio, direttamente nella tua mail</h2>
+    <p>Nuove partenze, itinerari e racconti dalle terre che amo: Nord Africa, Medio Oriente e Mediterraneo.</p>
+    <form class="news" id="popNewsForm">
+      <label for="popMail">Desidero ricevere ispirazioni di viaggio</label>
+      <div class="campo"><input id="popMail" type="email" placeholder="La tua email" required autocomplete="email"><button class="btn btn-ocra" type="submit">Iscriviti</button></div>
+      <small>Riceverai una mail due volte al mese. Quando vorrai, potrai disiscriverti.</small>
+    </form>
+    <button class="pop-dopo" type="button">No, grazie</button>
+  </div>
+</dialog>
+
 <script src="assets/js/viaggi.js"></script>
 <script src="assets/js/site.js?v=2"></script>
-<script src="assets/js/home.js"></script>
+<script src="assets/js/home.js?v=2"></script>
 <script src="assets/js/recensioni.js?v=2"></script>
 </body>
 </html>
