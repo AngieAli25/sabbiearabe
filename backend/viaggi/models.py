@@ -57,7 +57,7 @@ def in_webp(campo, larghezza):
 class Programma(models.Model):
     slug = models.SlugField(
         "indirizzo della pagina", max_length=80, unique=True,
-        help_text="Diventa viaggio-<indirizzo>.html. Solo lettere minuscole, numeri e trattini. Meglio non cambiarlo dopo la pubblicazione.",
+        help_text="Diventa la pagina viaggio-<indirizzo>. Solo lettere minuscole, numeri e trattini. Meglio non cambiarlo dopo la pubblicazione.",
     )
     pubblicato = models.BooleanField("pubblicato sul sito", default=True)
     vetrina = models.BooleanField(
@@ -115,7 +115,7 @@ class Programma(models.Model):
         super().save(*args, **kwargs)
 
     def get_absolute_url(self):
-        return f"{settings.SITO_URL}/viaggio-{self.slug}.html"
+        return f"{settings.SITO_URL}/viaggio-{self.slug}"
 
     def come_dizionario(self, solo_future=True):
         """Il viaggio nella forma di strumenti/viaggi.json, letta da sito.py."""

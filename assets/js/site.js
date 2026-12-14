@@ -10,7 +10,7 @@ addEventListener("scroll",onScroll,{passive:true});onScroll();
 $("#burger").addEventListener("click",e=>{const m=$("#menu");const o=m.classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o);nav.classList.toggle("solid",o||scrollY>10)});
 
 /* card di un viaggio di gruppo (home, pagina Viaggi, schede) */
-function tripCard(v){return `<a class="trip" href="viaggio-${v.id}.html" data-f="${v.f.join(" ")}">
+function tripCard(v){return `<a class="trip" href="viaggio-${v.id}" data-f="${v.f.join(" ")}">
   <div class="img"><img src="${v.card}" alt="" loading="lazy"><div class="data"><b>${v.g}</b><small>${v.m}</small></div>${v.stato?`<span class="stato">${v.stato}</span>`:""}</div>
   <p class="area">${v.area}</p><h3>${v.nome}</h3>
   <div class="info"><span>${durata(v)}</span><span>${quota(v)}</span></div></a>`}

@@ -29,16 +29,16 @@
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Sabbie Arabe, home">
+    <a class="brand" href="/" aria-label="Sabbie Arabe, home">
       <svg aria-hidden="true"><use href="#mark"/></svg>
       <span>Sabbie Arabe<small>Viaggi tra culture e civiltà</small></span>
     </a>
     <ul class="menu" id="menu">
-      <li><a href="viaggi.html" aria-current="page">Viaggi</a></li>
-      <li><a href="chi-sono.html">Chi sono</a></li>
-      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="viaggi" aria-current="page">Viaggi</a></li>
+      <li><a href="chi-sono">Chi sono</a></li>
+      <li><a href="contatti">Contatti</a></li>
     </ul>
-    <a class="btn btn-ocra" href="contatti.html">Richiedi informazioni</a>
+    <a class="btn btn-ocra" href="contatti">Richiedi informazioni</a>
     <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
@@ -188,7 +188,7 @@
         <p>Ti assisto nella preparazione della partenza, con informazioni e supporto per eventuali visti e documenti necessari, e resto al tuo fianco durante il viaggio, per accompagnarti in ogni fase della tua esperienza.</p>
       </div>
       <p class="per">Per chi viaggia in coppia, in famiglia, con gli amici o insieme al proprio circolo o associazione</p>
-      <a class="btn btn-ocra" href="contatti.html?servizio=su-misura">Diamo forma al tuo viaggio</a>
+      <a class="btn btn-ocra" href="contatti?servizio=su-misura">Diamo forma al tuo viaggio</a>
     </div>
     <ol class="fasi rivela">
       <li class="fase"><span class="n">01</span><div><h3>Ci conosciamo</h3><p>Mi racconti che cosa ti incuriosisce, con chi viaggi, quanto tempo hai e che ritmo preferisci.</p></div></li>
@@ -210,7 +210,7 @@
         <p>Tu mantieni la libertà di organizzare prenotazioni e servizi, con una traccia studiata per viaggiare in autonomia e con maggiore consapevolezza.</p>
       </div>
       <p class="per" style="color:#b06a35">Per chi ama viaggiare in autonomia, ma desidera partire con un progetto di viaggio ben costruito</p>
-      <a class="btn btn-indaco" href="contatti.html?servizio=travel-planning">Diamo forma al tuo viaggio</a>
+      <a class="btn btn-indaco" href="contatti?servizio=travel-planning">Diamo forma al tuo viaggio</a>
     </div>
     <div class="confronto-box rivela" style="--d:.15s">
       <p class="confronto-tit">Su misura o travel planning?</p>
@@ -239,7 +239,7 @@
           <h2>Hai in mente un viaggio? Raccontamelo.</h2>
           <p>Scrivimi la tua idea di viaggio. Ti rispondo personalmente.</p>
           <div class="cta-azioni">
-            <a class="btn btn-ocra" href="contatti.html">Scrivimi una mail</a>
+            <a class="btn btn-ocra" href="contatti">Scrivimi una mail</a>
             <a class="btn btn-ghost" href="https://wa.me/393297881077">Contattami su WhatsApp</a>
           </div>
         </div>
@@ -258,11 +258,11 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="index.html" aria-label="Sabbie Arabe, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Sabbie Arabe<small>Viaggi tra culture e civiltà</small></span></a>
+        <a class="brand" href="/" aria-label="Sabbie Arabe, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Sabbie Arabe<small>Viaggi tra culture e civiltà</small></span></a>
         <p class="claim">Viaggi culturali e naturalistici in Medio Oriente, Nord Africa e Mediterraneo.</p>
       </div>
-      <div><h4>Viaggi</h4><ul><li><a href="viaggi.html#gruppo">Viaggi di gruppo</a></li><li><a href="viaggi.html#su-misura">Viaggi su misura</a></li><li><a href="viaggi.html#travel-planning">Travel planning</a></li></ul></div>
-      <div><h4>Sabbie Arabe</h4><ul><li><a href="chi-sono.html">Chi sono</a></li><li><a href="contatti.html">Contatti</a></li><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li></ul></div>
+      <div><h4>Viaggi</h4><ul><li><a href="viaggi#gruppo">Viaggi di gruppo</a></li><li><a href="viaggi#su-misura">Viaggi su misura</a></li><li><a href="viaggi#travel-planning">Travel planning</a></li></ul></div>
+      <div><h4>Sabbie Arabe</h4><ul><li><a href="chi-sono">Chi sono</a></li><li><a href="contatti">Contatti</a></li><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li></ul></div>
       <div><h4>Contatti</h4><ul><li><a href="mailto:info@sabbiearabe.it">info@sabbiearabe.it</a></li><li><a href="tel:+393297881077">+39 329 788 1077</a></li><li>Lun–Ven, 9:00–18:00</li></ul></div>
     </div>
     <div class="legale">
@@ -273,12 +273,12 @@
 </footer>
 
 <script src="assets/js/viaggi.js"></script>
-<script src="assets/js/site.js?v=2"></script>
+<script src="assets/js/site.js?v=3"></script>
 <script>
 /* Pagina Viaggi: partenze con viaggio in evidenza e filtri animati, atlante delle terre */
 (()=>{
   const griglia=$("#griglia");
-  const evidenza=v=>`<a class="evidenza entra" href="viaggio-${v.id}.html"><img src="${v.hero}" alt="" loading="lazy"><span class="chip">Prossima partenza</span><span class="area">${v.area} · ${durata(v)}</span><h3>${v.nome}</h3><p class="sub">${v.sub}</p><span class="riga"><span><em>Data</em>${v.date}</span><span><em>${v.prezzo.startsWith("€")?"Quota da":"Quota"}</em>${v.prezzo}</span><span class="btn btn-ocra">Scopri il programma</span></span></a>`;
+  const evidenza=v=>`<a class="evidenza entra" href="viaggio-${v.id}"><img src="${v.hero}" alt="" loading="lazy"><span class="chip">Prossima partenza</span><span class="area">${v.area} · ${durata(v)}</span><h3>${v.nome}</h3><p class="sub">${v.sub}</p><span class="riga"><span><em>Data</em>${v.date}</span><span><em>${v.prezzo.startsWith("€")?"Quota da":"Quota"}</em>${v.prezzo}</span><span class="btn btn-ocra">Scopri il programma</span></span></a>`;
   const fit=()=>fitTitles(griglia);
   function mostra(f){
     const lista=viaggi.filter(v=>f==="tutti"||v.f.includes(f));
@@ -298,9 +298,9 @@
     const lista=viaggi.filter(v=>t==="mediterraneo"?v.f.includes("mediterraneo"):v.paese===t);
     li.querySelector("[data-conta]").textContent=lista.length?(lista.length===1?"1 partenza":lista.length+" partenze"):"Su misura";
     box.innerHTML=lista.length
-      ?`<span>Partenze in programma</span>`+lista.slice(0,4).map(v=>`<a class="voce" href="viaggio-${v.id}.html"><b style="font-weight:500">${v.nome}</b><span>${v.date}</span></a>`).join("")
-        +(lista.length>4?`<a class="voce" href="#gruppo"><b style="font-weight:500">E altre ${lista.length-4} partenze</b><span>Vedi tutte</span></a>`:"")+`<a class="btn btn-indaco" href="contatti.html?${lista.length===1?"viaggio="+lista[0].id:"servizio=gruppo"}">Chiedi informazioni</a>`
-      :`<span>Nessuna partenza di gruppo in programma al momento.</span><a class="btn btn-indaco" href="contatti.html?servizio=su-misura&amp;destinazione=${encodeURIComponent(li.querySelector("b").textContent)}">Progettiamolo su misura</a>`;
+      ?`<span>Partenze in programma</span>`+lista.slice(0,4).map(v=>`<a class="voce" href="viaggio-${v.id}"><b style="font-weight:500">${v.nome}</b><span>${v.date}</span></a>`).join("")
+        +(lista.length>4?`<a class="voce" href="#gruppo"><b style="font-weight:500">E altre ${lista.length-4} partenze</b><span>Vedi tutte</span></a>`:"")+`<a class="btn btn-indaco" href="contatti?${lista.length===1?"viaggio="+lista[0].id:"servizio=gruppo"}">Chiedi informazioni</a>`
+      :`<span>Nessuna partenza di gruppo in programma al momento.</span><a class="btn btn-indaco" href="contatti?servizio=su-misura&amp;destinazione=${encodeURIComponent(li.querySelector("b").textContent)}">Progettiamolo su misura</a>`;
   });
   function attiva(li,toggle){
     const gia=li.classList.contains("on");

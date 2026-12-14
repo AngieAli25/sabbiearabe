@@ -14,7 +14,7 @@ Il sito e il pannello sono due progetti Vercel collegati alla stessa repository:
 
 Il `vercel.json` del sito gira al pannello questi indirizzi, così chi visita resta sul dominio del sito:
 
-- `/viaggio-<indirizzo>.html` → la scheda del viaggio, letta dal database;
+- `/viaggio-<indirizzo>` → la scheda del viaggio, letta dal database;
 - `/assets/js/viaggi.js` → l'elenco delle partenze usato da home, pagina Viaggi e modulo contatti;
 - `/admin` e `/static` → il pannello stesso, così Silvia entra da **https://sabbiearabe.vercel.app/admin**.
 

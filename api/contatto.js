@@ -4,7 +4,7 @@
      RESEND_API_KEY  chiave API di Resend (il dominio sabbiearabe.it va verificato su Resend)
      MAIL_FROM       mittente, es. "Sabbie Arabe <info@sabbiearabe.it>"
      MAIL_TO         chi riceve le richieste, es. info@sabbiearabe.it
-   Poi in contatti.html: data-endpoint="/api/contatto". */
+   Poi nella pagina contatti: data-endpoint="/api/contatto". */
 const OBBLIGATORI = ["nome", "cognome", "cellulare", "email", "persone", "esperienza"];
 
 module.exports = async (req, res) => {

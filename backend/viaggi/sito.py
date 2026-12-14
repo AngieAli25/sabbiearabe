@@ -24,16 +24,16 @@ SPRITE = """<svg width="0" height="0" style="position:absolute" aria-hidden="tru
 
 HEADER = """<header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Sabbie Arabe, home">
+    <a class="brand" href="/" aria-label="Sabbie Arabe, home">
       <svg aria-hidden="true"><use href="#mark"/></svg>
       <span>Sabbie Arabe<small>Viaggi tra culture e civiltà</small></span>
     </a>
     <ul class="menu" id="menu">
-      <li><a href="viaggi.html" aria-current="page">Viaggi</a></li>
-      <li><a href="chi-sono.html">Chi sono</a></li>
-      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="viaggi" aria-current="page">Viaggi</a></li>
+      <li><a href="chi-sono">Chi sono</a></li>
+      <li><a href="contatti">Contatti</a></li>
     </ul>
-    <a class="btn btn-ocra" href="contatti.html">Richiedi informazioni</a>
+    <a class="btn btn-ocra" href="contatti">Richiedi informazioni</a>
     <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
@@ -44,11 +44,11 @@ FOOTER = """<footer class="footer">
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="index.html" aria-label="Sabbie Arabe, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Sabbie Arabe<small>Viaggi tra culture e civiltà</small></span></a>
+        <a class="brand" href="/" aria-label="Sabbie Arabe, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Sabbie Arabe<small>Viaggi tra culture e civiltà</small></span></a>
         <p class="claim">Viaggi culturali e naturalistici in Medio Oriente, Nord Africa e Mediterraneo.</p>
       </div>
-      <div><h4>Viaggi</h4><ul><li><a href="viaggi.html#gruppo">Viaggi di gruppo</a></li><li><a href="viaggi.html#su-misura">Viaggi su misura</a></li><li><a href="viaggi.html#travel-planning">Travel planning</a></li></ul></div>
-      <div><h4>Sabbie Arabe</h4><ul><li><a href="chi-sono.html">Chi sono</a></li><li><a href="contatti.html">Contatti</a></li><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li></ul></div>
+      <div><h4>Viaggi</h4><ul><li><a href="viaggi#gruppo">Viaggi di gruppo</a></li><li><a href="viaggi#su-misura">Viaggi su misura</a></li><li><a href="viaggi#travel-planning">Travel planning</a></li></ul></div>
+      <div><h4>Sabbie Arabe</h4><ul><li><a href="chi-sono">Chi sono</a></li><li><a href="contatti">Contatti</a></li><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li></ul></div>
       <div><h4>Contatti</h4><ul><li><a href="mailto:info@sabbiearabe.it">info@sabbiearabe.it</a></li><li><a href="tel:+393297881077">+39 329 788 1077</a></li><li>Lun–Ven, 9:00–18:00</li></ul></div>
     </div>
     <div class="legale">
@@ -69,7 +69,7 @@ def cta(v):
           <h2>Hai domande su questo viaggio?</h2>
           <p>Scrivimi: ti racconto com'è organizzato e se è adatto a te. Ti rispondo personalmente.</p>
           <div class="cta-azioni">
-            <a class="btn btn-ocra" href="contatti.html?viaggio={e(v['id'])}">Scrivimi una mail</a>
+            <a class="btn btn-ocra" href="contatti?viaggio={e(v['id'])}">Scrivimi una mail</a>
             <a class="btn btn-ghost" href="https://wa.me/393297881077">Contattami su WhatsApp</a>
           </div>
         </div>
@@ -127,7 +127,7 @@ def scheda(v):
         <h2 class="h2">Il programma</h2>
         <div class="in-arrivo">
           <p>Il programma dettagliato, giorno per giorno, sarà pubblicato a breve. Se questo viaggio ti interessa scrivimi: ti mando subito tappe, quote e condizioni.</p>
-          <a class="btn btn-indaco" href="contatti.html?viaggio={e(v['id'])}">Chiedi il programma</a>
+          <a class="btn btn-indaco" href="contatti?viaggio={e(v['id'])}">Chiedi il programma</a>
         </div>
       </div>
 """
@@ -226,7 +226,7 @@ def scheda(v):
 {riep_html}
       </dl>
       <div class="prezzo"><span>{prezzo_txt}</span><strong>{e(v['prezzo'])}</strong></div>
-      <a class="btn btn-ocra" href="contatti.html?viaggio={e(v['id'])}">Chiedi disponibilità</a>
+      <a class="btn btn-ocra" href="contatti?viaggio={e(v['id'])}">Chiedi disponibilità</a>
       {'<a class="btn btn-linea" href="#programma">Leggi il programma</a>' if completo else ''}
       <small>{e(nota)}</small>
     </aside>
@@ -245,7 +245,7 @@ def scheda(v):
       <button class="round" id="tPrev" aria-label="Scorri indietro"><svg><use href="#sx"/></svg></button>
       <button class="round" id="tNext" aria-label="Scorri avanti"><svg><use href="#dx"/></svg></button>
       <div class="progress" aria-hidden="true"><i id="tBar"></i></div>
-      <a class="btn btn-ocra" href="viaggi.html#gruppo">Tutti i viaggi</a>
+      <a class="btn btn-ocra" href="viaggi#gruppo">Tutti i viaggi</a>
     </div>
   </div>
 </section>
@@ -256,7 +256,7 @@ def scheda(v):
 {FOOTER}
 
 <script src="assets/js/viaggi.js"></script>
-<script src="assets/js/site.js?v=2"></script>
+<script src="assets/js/site.js?v=3"></script>
 <script src="assets/js/scheda.js"></script>
 </body>
 </html>

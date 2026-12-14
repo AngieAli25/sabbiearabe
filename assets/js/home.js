@@ -8,7 +8,7 @@ function fillHero(v){
   $("#hTitle").textContent=v.titolo;$("#hSub").textContent=v.sub;
   $("#hData").innerHTML=`<span><em>Date</em><strong>${v.date}</strong></span>`;
   $("#hMeta").innerHTML=`<span><em>Durata</em><strong>${durata(v)}</strong></span><span><em>${v.prezzo.startsWith("€")?"Quota da":"Quota"}</em><strong>${v.prezzo}</strong></span>`;
-  $("#hLink").href=`viaggio-${v.id}.html`;
+  $("#hLink").href=`viaggio-${v.id}`;
 }
 function renderHero(i,first){
   cur=(i+vetrina.length)%vetrina.length;const v=vetrina[cur];

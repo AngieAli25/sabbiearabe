@@ -16,7 +16,7 @@ class Migration(migrations.Migration):
             name='Programma',
             fields=[
                 ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
-                ('slug', models.SlugField(help_text='Diventa viaggio-<indirizzo>.html. Solo lettere minuscole, numeri e trattini. Meglio non cambiarlo dopo la pubblicazione.', max_length=80, unique=True, verbose_name='indirizzo della pagina')),
+                ('slug', models.SlugField(help_text='Diventa la pagina viaggio-<indirizzo>. Solo lettere minuscole, numeri e trattini. Meglio non cambiarlo dopo la pubblicazione.', max_length=80, unique=True, verbose_name='indirizzo della pagina')),
                 ('pubblicato', models.BooleanField(default=True, verbose_name='pubblicato sul sito')),
                 ('vetrina', models.BooleanField(default=False, help_text='Compare nel carosello grande in cima alla home (la prima partenza).', verbose_name='in vetrina in home')),
                 ('titolo', models.CharField(help_text='Il titolo grande in home, es. «Tutto deserto».', max_length=80, verbose_name='titolo breve')),
