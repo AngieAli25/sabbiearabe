@@ -4,7 +4,7 @@ In locale funziona senza configurazione (SQLite e foto nella cartella media/).
 Su Vercel legge tutto dalle variabili d'ambiente del progetto:
   SECRET_KEY              chiave segreta di Django (obbligatoria online)
   DATABASE_URL            database Postgres (lo imposta l'integrazione Neon)
-  BLOB_READ_WRITE_TOKEN   archivio Vercel Blob per le foto caricate
+  BLOB_STORE_ID (o BLOB_READ_WRITE_TOKEN)   archivio Vercel Blob per le foto, impostato collegando Blob
   SITO_URL                indirizzo del sito pubblico, es. https://sabbiearabe.vercel.app
   ADMIN_USERNAME / ADMIN_PASSWORD / ADMIN_EMAIL   primo utente, creato al deploy
 """
@@ -57,6 +57,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "viaggi.middleware.header_vercel",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -116,7 +117,7 @@ MEDIA_ROOT = BASE_DIR / "media"
 STORAGES = {
     "default": {
         "BACKEND": "viaggi.storage.BlobStorage"
-        if os.environ.get("BLOB_READ_WRITE_TOKEN")
+        if os.environ.get("BLOB_READ_WRITE_TOKEN") or os.environ.get("BLOB_STORE_ID")
         else "django.core.files.storage.FileSystemStorage"
     },
     "staticfiles": {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"},
