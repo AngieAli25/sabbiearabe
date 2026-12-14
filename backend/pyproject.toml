@@ -12,6 +12,10 @@ dependencies = [
     "pillow>=11",
 ]
 
+[tool.vercel]
+# applicazione Django servita da Vercel
+entrypoint = "sabbie.wsgi:application"
+
 [tool.vercel.scripts]
 # dopo l'installazione delle dipendenze: migrazioni, utente admin e primo caricamento dei viaggi
 build = "python manage.py prepara"
