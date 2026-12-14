@@ -26,12 +26,12 @@
       "destination": "https://sabbiearabe-admin.vercel.app/admin/"
     },
     {
-      "source": "/admin/:path*",
-      "destination": "https://sabbiearabe-admin.vercel.app/admin/:path*"
+      "source": "/admin/:path(.*)",
+      "destination": "https://sabbiearabe-admin.vercel.app/admin/:path"
     },
     {
-      "source": "/static/:path*",
-      "destination": "https://sabbiearabe-admin.vercel.app/static/:path*"
+      "source": "/static/:path(.*)",
+      "destination": "https://sabbiearabe-admin.vercel.app/static/:path"
     }
   ]
 }
