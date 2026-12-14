@@ -12,7 +12,7 @@ Il sito e il pannello sono due progetti Vercel collegati alla stessa repository:
 | sito (quello che c'è già) | radice della repo | pagine statiche, form contatti (`api/contatto.js`) |
 | **sabbiearabe-admin** (nuovo) | `backend/` | pannello su `/admin`, schede viaggio e `viaggi.js` generati dal database |
 
-Il `vercel.json` del sito gira al pannello due tipi di indirizzi, così chi visita resta su sabbiearabe.it:
+Il `vercel.json` del sito gira al pannello questi indirizzi, così chi visita resta sul dominio del sito:
 
 - `/viaggio-<indirizzo>.html` → la scheda del viaggio, letta dal database;
 - `/assets/js/viaggi.js` → l'elenco delle partenze usato da home, pagina Viaggi e modulo contatti;

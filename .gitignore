@@ -1,6 +1,10 @@
 .claude/
 .DS_Store
 
+# generati in locale da strumenti/genera-viaggi.py: online li fornisce il pannello (vedi vercel.json)
+/viaggio-*.html
+/assets/js/viaggi.js
+
 # pannello Django
 __pycache__/
 backend/.venv/

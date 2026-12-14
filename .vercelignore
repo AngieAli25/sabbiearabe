@@ -1,3 +1,6 @@
 # vale per entrambi i progetti Vercel (sito e pannello): percorsi dalla radice della repo
 /strumenti/
 .DS_Store
+# generati in locale: online li fornisce il pannello (vedi vercel.json)
+/viaggio-*.html
+/assets/js/viaggi.js
