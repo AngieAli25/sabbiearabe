@@ -12,7 +12,6 @@ import os
 from pathlib import Path
 
 import dj_database_url
-from django.urls import reverse_lazy
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 SU_VERCEL = bool(os.environ.get("VERCEL"))
@@ -141,6 +140,7 @@ UNFOLD = {
             "800": "#76482a", "900": "#5c3a23", "950": "#331f12",
         },
     },
+    # link scritti per esteso: Vercel legge queste impostazioni al build senza avviare Django
     "SIDEBAR": {
         "show_search": False,
         "show_all_applications": False,
@@ -148,13 +148,13 @@ UNFOLD = {
             {
                 "title": "Sito",
                 "items": [
-                    {"title": "Viaggi", "icon": "luggage", "link": reverse_lazy("admin:viaggi_programma_changelist")},
+                    {"title": "Viaggi", "icon": "luggage", "link": "/admin/viaggi/programma/"},
                 ],
             },
             {
                 "title": "Accesso",
                 "items": [
-                    {"title": "Utenti", "icon": "person", "link": reverse_lazy("admin:auth_user_changelist")},
+                    {"title": "Utenti", "icon": "person", "link": "/admin/auth/user/"},
                 ],
             },
         ],
