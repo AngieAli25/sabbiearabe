@@ -83,10 +83,17 @@ TEMPLATES = [
     },
 ]
 
-DATABASES = {
-    "default": dj_database_url.config(
-        default=f"sqlite:///{BASE_DIR / 'db.sqlite3'}", conn_max_age=0, ssl_require=SU_VERCEL
+# Neon imposta DATABASE_URL (a volte anche POSTGRES_URL); in locale si usa SQLite
+URL_DATABASE = os.environ.get("DATABASE_URL") or os.environ.get("POSTGRES_URL")
+if SU_VERCEL and not URL_DATABASE:
+    raise RuntimeError(
+        "Manca il database: nel progetto Vercel apri Storage, crea un database Neon e collegalo "
+        "al progetto (imposta DATABASE_URL), poi rifai il deploy."
     )
+DATABASES = {
+    "default": dj_database_url.parse(URL_DATABASE, conn_max_age=0, ssl_require=True)
+    if URL_DATABASE
+    else {"ENGINE": "django.db.backends.sqlite3", "NAME": BASE_DIR / "db.sqlite3"}
 }
 
 AUTH_PASSWORD_VALIDATORS = [
