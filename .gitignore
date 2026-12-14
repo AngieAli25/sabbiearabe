@@ -1,2 +1,11 @@
 .claude/
 .DS_Store
+
+# pannello Django
+__pycache__/
+backend/.venv/
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+.env*
+!backend/.env.esempio

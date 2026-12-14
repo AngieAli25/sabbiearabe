@@ -1,0 +1,471 @@
+{
+ "_nota": "Viaggi di gruppo 2027 comunicati da Silvia. Solo «algeri-tadrart» ha il programma completo (dal PDF); per gli altri si aggiungono intro, programma, comprende, non_comprende e pratiche quando arrivano i PDF. Dopo ogni modifica: python3 strumenti/genera-viaggi.py",
+ "programmi": [
+  {
+   "id": "algeri-tadrart",
+   "titolo": "Tutto deserto",
+   "nome": "Tutto deserto: Algeri e Tadrart",
+   "nome_lungo": "Tutto deserto: Algeri e Tadrart in campo tendato",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "vetrina": true,
+   "sub": "Dalla vivacità della Casbah di Algeri ai silenzi delle dune sahariane, tra incisioni rupestri e cultura tuareg.",
+   "tipo": "Tour in piccolo gruppo con accompagnatore dall'Italia e guida locale",
+   "partenze": [
+    {
+     "date": "30 gen – 6 feb 2027",
+     "g": "30",
+     "m": "gen 2027",
+     "giorni": 8,
+     "ordine": "2027-01-30",
+     "stato": "Iscrizioni aperte"
+    },
+    {
+     "date": "9 – 16 ott 2027",
+     "g": "9",
+     "m": "ott 2027",
+     "giorni": 8,
+     "ordine": "2027-10-09"
+    }
+   ],
+   "prezzo": "€ 1.570",
+   "hero": "assets/img/hero-algeri-tadrart.webp",
+   "card": "assets/img/card-algeri-tadrart.webp",
+   "hero_alt": "Un uomo avvolto nel cheche seduto sulla cresta di una duna, Sahara algerino",
+   "gruppo": "Da 8 a 16 partecipanti",
+   "impegno": "Adatto a tutti",
+   "singola": "+ € 45 in camera, + € 60 in tenda",
+   "nota_quota": "Quota per persona in camera o tenda doppia. Voli dall'Italia esclusi: da 390 € in base all'aeroporto di partenza.",
+   "intro": [
+    "Questo itinerario è pensato per chi predilige la natura e gli spazi sconfinati del deserto algerino più bello, nell'estremo sud-est del paese.",
+    "Atterreremo ad Algeri e approfitteremo dell'attesa del volo per il deserto per una panoramica della città e della vivace Casbah. Il viaggio prosegue poi nel profondo sud del paese, tra gli straordinari paesaggi del Tadrart Rouge e dell'Erg Admer, con pernottamenti in campo tendato oppure in hotel a Djanet.",
+    "Un viaggio adatto a tutti, in piccolo gruppo e con guida locale, per apprezzare al meglio la storia, la natura e il silenzio del deserto."
+   ],
+   "temi": [
+    [
+     "La Casbah di Algeri",
+     "Una panoramica della capitale e della sua città vecchia, prima del volo per Djanet."
+    ],
+    [
+     "Arte rupestre",
+     "Le pitture dell'oued In Djeran, con la giraffa «accucciata», e il graffito della «mucca che piange»."
+    ],
+    [
+     "Notti nel deserto",
+     "Cinque notti in campo tendato itinerante, con cucina da campo e il cielo del Sahara."
+    ]
+   ],
+   "programma": [
+    [
+     "1",
+     "Italia – Algeri – Djanet",
+     "Partenza dall'Italia con volo per Algeri. All'arrivo, disbrigo delle formalità d'ingresso, incontro con la guida in aeroporto e visita panoramica della città. Dopo cena, trasferimento in aeroporto per il volo per Djanet (22:00 – 00:15). Accoglienza delle guide tuareg e trasferimento in hotel.",
+     "Cena · Hotel a Djanet"
+    ],
+    [
+     "2",
+     "Djanet – El Beridj – Moul N'Aga",
+     "Dopo colazione, ottenuti i permessi di viaggio, partiamo verso sud-est lungo la nuova strada asfaltata che porta alle propaggini del Tadrart: un gioiello naturale, protetto come parco nazionale per i suoi paesaggi e per la sua ricca collezione di arte rupestre. Pranzo pic-nic lungo il percorso.",
+     "Pensione completa · Campo tendato"
+    ],
+    [
+     "3",
+     "Moul N'Aga – Tin Merzouga",
+     "Un breve spostamento tra paesaggi sempre diversi verso un'altra zona splendida: dune di sabbia gialla e picchi di arenaria che spuntano come funghi in un mare fermo e fossilizzato. Brevi passeggiate per scoprirne gli angoli più suggestivi, vivendo il deserto con la calma che ne è l'essenza.",
+     "Pensione completa · Campo tendato"
+    ],
+    [
+     "4",
+     "Tin Merzouga – Tissetteka",
+     "Siamo nel Tadrart, area di arenarie friabili e di recente formazione geologica. La sabbia si fa sempre più colorata, fino all'esplosione di rosso delle grandi dune di Tin Merzouga, dove il tramonto ci avvolge in un'atmosfera magica.",
+     "Pensione completa · Campo tendato"
+    ],
+    [
+     "5",
+     "Tissetteka – Erg Admer",
+     "Ripercorriamo a ritroso l'itinerario, fermandoci davanti alle opere di arte rupestre lasciate dai nostri predecessori sahariani, in gran parte del periodo bovidiano. Nel canyon dell'oued In Djeran, tra gole profonde e figure di pietra scolpite dal vento, i ripari custodiscono una delle più belle gallerie di arte rupestre del Sahara, con la celebre giraffa «accucciata». Poi lasciamo il Tadrart per l'Erg Admer.",
+     "Pensione completa · Campo tendato"
+    ],
+    [
+     "6",
+     "Erg Admer – Tikoubaouine",
+     "L'Erg Admer è un mare di dune dorate che corre parallelo all'altopiano del Tassili. Nella vicina zona di Tigharghart si trova il graffito più famoso del Sahara, «la mucca che piange».",
+     "Pensione completa · Campo tendato"
+    ],
+    [
+     "7",
+     "Tikoubaouine – Essendilène – Djanet",
+     "Al mattino raggiungiamo a piedi, in circa un'ora e mezza, la guelta di Essendilène: un serbatoio naturale di acqua piovana alla fine di un letto di fiume fossile, che dà vita a una foresta di oleandri e a due famiglie tuareg. Rientrando a Djanet ci fermiamo a Tikoubaouine, tra una delle più grandi tombe solari preistoriche e una selva di guglie e archi naturali. In hotel per una doccia e un po' di riposo, poi cena e trasferimento in aeroporto.",
+     "Pensione completa"
+    ],
+    [
+     "8",
+     "Djanet – Algeri – Italia",
+     "Volo per Algeri alle 3:40, con arrivo alle 5:55, e coincidenza per il rientro in Italia. Su richiesta è possibile aggiungere un giorno per visitare Algeri.",
+     ""
+    ]
+   ],
+   "comprende": [
+    "Tour di gruppo esclusivo Sabbie Arabe con accompagnatore dall'Italia e guida locale",
+    "Voli interni Algeri – Djanet come da programma",
+    "Trasferimenti privati da e per l'aeroporto",
+    "2 notti in hotel 3* a Djanet (Hotel des Ambassadeurs o similare) e 5 notti in tenda igloo nel campo tendato",
+    "Pensione completa, con acqua e bibite analcoliche",
+    "Visite come da programma",
+    "Trasferimenti in pulmino e in fuoristrada 4x4 nel deserto, 3 ospiti per auto",
+    "Assistenza personalizzata prima, durante e dopo il viaggio",
+    "Quota d'iscrizione e assicurazione medico-bagaglio",
+    "Disbrigo delle pratiche per il visto"
+   ],
+   "non_comprende": [
+    "Voli dall'Italia, da 390 € in base all'aeroporto di partenza",
+    "Assicurazione annullamento e aumento dei massimali per le spese mediche, 95 € (facoltativa ma fortemente consigliata)",
+    "Visto per l'Algeria, 165 € da pagare all'arrivo ad Algeri (importo soggetto a variazioni senza preavviso)",
+    "Supplemento camera singola 45 €, tenda singola nel deserto 60 €",
+    "Mance a guide, autisti e cuoco (consigliati 8 € al giorno a persona)",
+    "Spese personali e tutto quanto non indicato alla voce «La quota comprende»"
+   ],
+   "pratiche": [
+    [
+     "Gruppo",
+     "Il viaggio è confermato al raggiungimento di 8 partecipanti, per un massimo di 16."
+    ],
+    [
+     "Clima",
+     "A gennaio e febbraio le giornate sono miti e soleggiate, intorno ai 18–21 °C, ideali per camminare ed esplorare in fuoristrada senza soffrire il caldo; di notte si scende a 4–6 °C."
+    ],
+    [
+     "Notti nel deserto",
+     "Campo tendato itinerante con tende igloo a due posti e materassini forniti; il sacco a pelo è personale. Non ci sono servizi igienici, ma c'è acqua per lavarsi. Su richiesta, con supplemento, si può dormire in hotel a Djanet."
+    ],
+    [
+     "Pasti nel deserto",
+     "Cucina da campo con attrezzatura completa. Colazione con caffè, latte, pane, burro, marmellata, formaggio e tè; pranzo leggero in formula pic-nic su stuoie; la sera una cena calda preparata dal cuoco con prodotti freschi, a tavola."
+    ],
+    [
+     "Documenti e visto",
+     "Passaporto con almeno 6 mesi di validità dalla data di rientro e una pagina libera, senza visti di Israele. Il visto turistico va richiesto entro 30 giorni dalla partenza: ci occupiamo noi della pre-autorizzazione, basta la foto del passaporto. Il visto si paga poi in aeroporto all'arrivo."
+    ],
+    [
+     "Vaccinazioni",
+     "Nessuna vaccinazione richiesta."
+    ],
+    [
+     "Sicurezza",
+     "L'Algeria sta investendo molto nel turismo e la sicurezza è una priorità: le zone toccate dalle nostre proposte sono visitate da anni da decine di viaggiatori."
+    ],
+    [
+     "Lo spirito giusto",
+     "Si raccomanda, a donne e uomini, un abbigliamento rispettoso delle usanze di una popolazione quasi interamente musulmana. Spirito di adattamento, curiosità e mentalità aperta sono indispensabili."
+    ]
+   ]
+  },
+  {
+   "id": "egitto",
+   "titolo": "Cairo e Alessandria",
+   "nome": "Egitto: Cairo, GEM e Alessandria",
+   "nome_lungo": "Egitto: Cairo, GEM e Alessandria",
+   "area": "Egitto",
+   "f": [
+    "nordafrica",
+    "mediterraneo"
+   ],
+   "paese": "egitto",
+   "sub": "Il Cairo, il nuovo Grand Egyptian Museum e Alessandria, affacciata sul Mediterraneo.",
+   "partenze": [
+    {
+     "date": "24 – 28 feb 2027",
+     "g": "24",
+     "m": "feb 2027",
+     "giorni": 5,
+     "ordine": "2027-02-24"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Le piramidi di Giza viste dalla base della Grande Piramide",
+   "vetrina": true
+  },
+  {
+   "id": "ghardaia-tadrart",
+   "titolo": "Ghardaia e Tadrart",
+   "nome": "Algeri, Ghardaia e Tadrart",
+   "nome_lungo": "Algeri, Ghardaia e deserto del Tadrart in campo tendato",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "sub": "Dalla capitale alle città della valle del M'zab, fino alle dune del Tadrart, con notti in campo tendato.",
+   "partenze": [
+    {
+     "date": "13 – 21 mar 2027",
+     "g": "13",
+     "m": "mar 2027",
+     "giorni": 9,
+     "ordine": "2027-03-13",
+     "stato": "Iscrizioni aperte"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Le case color sabbia di Ghardaia, nella valle del M'zab"
+  },
+  {
+   "id": "archeologia-deserto",
+   "titolo": "Archeologia e deserto",
+   "nome": "Algeria tra archeologia e deserto",
+   "nome_lungo": "Algeria tra archeologia e deserto",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "sub": "Algeri, tre siti archeologici patrimonio UNESCO, Costantina e il Sahara.",
+   "partenze": [
+    {
+     "date": "26 mar – 3 apr 2027",
+     "g": "26",
+     "m": "mar 2027",
+     "giorni": 9,
+     "ordine": "2027-03-26",
+     "stato": "Iscrizioni aperte"
+    },
+    {
+     "date": "29 ott – 7 nov 2027",
+     "g": "29",
+     "m": "ott 2027",
+     "giorni": 10,
+     "ordine": "2027-10-29",
+     "stato": "Iscrizioni aperte",
+     "nota": "In campo tendato"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "L'arco di Caracalla tra le rovine romane di Djemila",
+   "vetrina": true
+  },
+  {
+   "id": "rotte-del-tempo",
+   "titolo": "Sulle rotte del tempo",
+   "nome": "Algeria sulle rotte del tempo",
+   "nome_lungo": "Algeria sulle rotte del tempo: Algeri, archeologia romana e Ghardaia",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "sub": "Algeri, l'archeologia romana e Ghardaia, con la possibilità di proseguire nel deserto fino al 23 aprile.",
+   "partenze": [
+    {
+     "date": "10 – 18 apr 2027",
+     "g": "10",
+     "m": "apr 2027",
+     "giorni": 9,
+     "ordine": "2027-04-10",
+     "stato": "Iscrizioni aperte",
+     "nota": "Estensione nel deserto fino al 23 aprile"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Il mercato coperto nel ksar di Ghardaia"
+  },
+  {
+   "id": "algeria-mediterranea",
+   "titolo": "Algeria Mediterranea",
+   "nome": "Algeria Mediterranea",
+   "nome_lungo": "Algeria Mediterranea: Algeri, siti romani, Costantina e Orano",
+   "area": "Algeria",
+   "f": [
+    "nordafrica",
+    "mediterraneo"
+   ],
+   "paese": "algeria",
+   "sub": "Algeri, i siti romani, Costantina e Orano.",
+   "partenze": [
+    {
+     "date": "23 apr – 2 mag 2027",
+     "g": "23",
+     "m": "apr 2027",
+     "giorni": 10,
+     "ordine": "2027-04-23",
+     "stato": "Iscrizioni aperte"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Il cardo massimo di Tipasa tra colonne e pini",
+   "hero": "assets/img/hero-algeria.webp",
+   "card": "assets/img/card-algeria.webp"
+  },
+  {
+   "id": "uzbekistan",
+   "titolo": "Uzbekistan",
+   "nome": "Uzbekistan, città millenarie",
+   "nome_lungo": "Uzbekistan: città millenarie, antiche vie carovaniere e notte in yurta",
+   "area": "Asia centrale",
+   "f": [
+    "oriente"
+   ],
+   "paese": "uzbekistan",
+   "sub": "Città millenarie, antiche vie carovaniere e una notte in yurta.",
+   "partenze": [
+    {
+     "date": "22 – 30 mag 2027",
+     "g": "22",
+     "m": "mag 2027",
+     "giorni": 9,
+     "ordine": "2027-05-22"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "La piazza del Registan a Samarcanda",
+   "vetrina": true
+  },
+  {
+   "id": "sebiba-djanet",
+   "titolo": "Festival Sebiba",
+   "nome": "Festival Sebiba a Djanet",
+   "nome_lungo": "Festival Sebiba a Djanet: alla scoperta di una delle più affascinanti tradizioni tuareg",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "sub": "Alla scoperta di una delle più affascinanti tradizioni tuareg.",
+   "partenze": [
+    {
+     "date": "12 – 19 giu 2027",
+     "g": "12",
+     "m": "giu 2027",
+     "giorni": 8,
+     "ordine": "2027-06-12",
+     "stato": "Iscrizioni aperte"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Rilievi di arenaria nel Tassili n'Ajjer, vicino a Djanet",
+   "hero": "assets/img/hero-tassili.webp",
+   "card": "assets/img/card-tassili.webp"
+  },
+  {
+   "id": "assekrem",
+   "titolo": "Ghardaia e Assekrem",
+   "nome": "Algeri, Ghardaia e Assekrem",
+   "nome_lungo": "Algeri, Ghardaia e Assekrem",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "sub": "Dalla capitale alla valle del M'zab, fino all'altopiano dell'Assekrem, nel cuore dell'Hoggar.",
+   "partenze": [
+    {
+     "date": "20 – 28 nov 2027",
+     "g": "20",
+     "m": "nov 2027",
+     "giorni": 9,
+     "ordine": "2027-11-20"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "L'alba sulle guglie dell'Hoggar vista dal rifugio dell'Assekrem"
+  },
+  {
+   "id": "deserto-hotel",
+   "titolo": "Ghardaia e deserto",
+   "nome": "Algeri, Ghardaia e deserto",
+   "nome_lungo": "Algeri, Ghardaia e deserto in hotel",
+   "area": "Algeria",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "algeria",
+   "sub": "Tra fine e inizio anno: la capitale, la valle del M'zab e il Sahara, con pernottamenti in hotel.",
+   "partenze": [
+    {
+     "date": "27 dic 2027 – 5 gen 2028",
+     "g": "27",
+     "m": "dic 2027",
+     "giorni": 10,
+     "ordine": "2027-12-27"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Dune e rilievi di arenaria nel Sahara algerino al tramonto"
+  },
+  {
+   "id": "oman",
+   "titolo": "Oman",
+   "nome": "Oman, cultura e deserto",
+   "nome_lungo": "Oman, cultura e deserto",
+   "area": "Medio Oriente",
+   "f": [
+    "oriente"
+   ],
+   "paese": "oman",
+   "sub": "Tour di gruppo di 7 giorni e 6 notti, con possibili estensioni al mare.",
+   "partenze": [
+    {
+     "date": "Partenze ogni sabato",
+     "g": "Ogni",
+     "m": "sabato",
+     "giorni": 7,
+     "ordine": "9999-1"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Le piscine naturali di Wadi Bani Khalid tra le rocce",
+   "vetrina": true,
+   "tipo": "Tour di gruppo con partenze settimanali"
+  },
+  {
+   "id": "citta-imperiali",
+   "titolo": "Città imperiali",
+   "nome": "Marocco, città imperiali",
+   "nome_lungo": "Marocco: Città imperiali",
+   "area": "Marocco",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "marocco",
+   "sub": "Tour in piccolo gruppo con guida in italiano, minimo 2 partecipanti.",
+   "partenze": [
+    {
+     "date": "Partenze settimanali",
+     "g": "Ogni",
+     "m": "settimana",
+     "giorni": null,
+     "ordine": "9999-2"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "La medina di Fès vista dalle colline, con i minareti e i tetti verdi",
+   "tipo": "Tour in piccolo gruppo con guida in italiano"
+  },
+  {
+   "id": "kasbah-deserto",
+   "titolo": "Kasbah e deserto",
+   "nome": "Marocco, kasbah e deserto",
+   "nome_lungo": "Marocco: Kasbah e deserto",
+   "area": "Marocco",
+   "f": [
+    "nordafrica"
+   ],
+   "paese": "marocco",
+   "sub": "Tour in piccolo gruppo con guida in italiano, minimo 2 partecipanti.",
+   "partenze": [
+    {
+     "date": "Partenze settimanali",
+     "g": "Ogni",
+     "m": "settimana",
+     "giorni": null,
+     "ordine": "9999-3"
+    }
+   ],
+   "prezzo": "Su richiesta",
+   "hero_alt": "Lo ksar di Aït Benhaddou tra le palme",
+   "tipo": "Tour in piccolo gruppo con guida in italiano"
+  }
+ ]
+}

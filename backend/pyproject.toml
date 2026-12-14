@@ -1,0 +1,17 @@
+[project]
+name = "sabbiearabe-admin"
+version = "1.0.0"
+description = "Pannello di Sabbie Arabe per gestire i viaggi (Django + Unfold su Vercel)"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=5.2,<5.3",
+    "django-unfold>=0.112",
+    "dj-database-url>=2.3",
+    "psycopg[binary]>=3.2",
+    "vercel-blob>=0.6",
+    "pillow>=11",
+]
+
+[tool.vercel.scripts]
+# dopo l'installazione delle dipendenze: migrazioni, utente admin e primo caricamento dei viaggi
+build = "python manage.py prepara"
