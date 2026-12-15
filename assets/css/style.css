@@ -280,6 +280,8 @@ h1,h2,h3{text-wrap:balance}
 
 /* ---------- CTA + FOOTER ---------- */
 .chiusura{padding:0 0 clamp(70px,9vw,120px)}
+/* in home la sezione sopra è color sabbia: serve aria prima del box blu */
+.passi+.chiusura{padding-top:clamp(70px,9vw,120px)}
 .cta-box{background:var(--indaco);color:#fff;border-radius:26px;padding:clamp(40px,6vw,80px);position:relative;overflow:hidden}
 .cta-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(40px,7vw,120px);align-items:end;position:relative;z-index:1}
 .cta-top h2{font-size:clamp(1.9rem,3.6vw,3.2rem);text-wrap:balance}
