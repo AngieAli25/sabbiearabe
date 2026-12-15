@@ -86,7 +86,7 @@ legaUltime();
 
 /* newsletter: ogni form .news iscrive l'email alla lista Mailchimp di Silvia.
    Usa il modulo incorporato di Mailchimp (indirizzo pubblico, nessuna chiave nel sito).
-   Mailchimp manda poi la mail di conferma, se la lista ha il doppio consenso attivo. */
+   La lista non usa il doppio consenso: l'iscrizione vale subito, senza mail di conferma. */
 const MAILCHIMP="https://sabbiearabe.us15.list-manage.com/subscribe/post?u=e94d3a0ec0f33ce0bad2379d8&id=a5ad3fb845&f_id=00f399e1f0";/* Mailchimp > Audience > Signup forms > Embedded forms: l'indirizzo in action="..." */
 function iscriviNewsletter(email){return new Promise((ok,ko)=>{
   if(!MAILCHIMP)return ko(new Error("newsletter non collegata"));
@@ -103,7 +103,7 @@ $$("form.news").forEach(f=>f.addEventListener("submit",async e=>{e.preventDefaul
   try{const r=await iscriviNewsletter(mail.value.trim());
     const gia=/already|già/i.test(r.msg||"");
     if(r.result==="success"||gia){
-      nota.textContent=gia?"Questa email è già iscritta: grazie!":"Grazie! Controlla la tua mail per confermare l'iscrizione.";
+      nota.textContent=gia?"Questa email è già iscritta: grazie!":"Grazie per l'iscrizione! Ci sentiamo alla prossima newsletter.";
       f.querySelector(".campo").hidden=true;f.dispatchEvent(new CustomEvent("iscritto"));
     }else nota.textContent=(r.msg||"").replace(/<[^>]*>/g,"").replace(/^\d+\s*-\s*/,"").trim()||"Qualcosa non ha funzionato, riprova tra poco.";
   }catch{nota.textContent="Qualcosa non ha funzionato, riprova tra poco."}

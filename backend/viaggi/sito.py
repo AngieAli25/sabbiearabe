@@ -256,7 +256,7 @@ def scheda(v):
 {FOOTER}
 
 <script src="assets/js/viaggi.js"></script>
-<script src="assets/js/site.js?v=4"></script>
+<script src="assets/js/site.js?v=5"></script>
 <script src="assets/js/scheda.js"></script>
 </body>
 </html>
