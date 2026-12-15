@@ -73,7 +73,7 @@ def cta(v):
             <a class="btn btn-ghost" href="https://wa.me/393297881077">Contattami su WhatsApp</a>
           </div>
         </div>
-        <form class="news" onsubmit="event.preventDefault();this.querySelector('small').textContent='Grazie! Ci sentiamo alla prossima mail.'">
+        <form class="news">
           <label for="mail">Desidero ricevere ispirazioni di viaggio</label>
           <div class="campo"><input id="mail" type="email" placeholder="La tua email" required><button class="btn btn-ocra" type="submit">Iscriviti</button></div>
           <small>Riceverai una mail due volte al mese. Quando vorrai, potrai disiscriverti.</small>
@@ -256,7 +256,7 @@ def scheda(v):
 {FOOTER}
 
 <script src="assets/js/viaggi.js"></script>
-<script src="assets/js/site.js?v=3"></script>
+<script src="assets/js/site.js?v=4"></script>
 <script src="assets/js/scheda.js"></script>
 </body>
 </html>

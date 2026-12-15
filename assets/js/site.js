@@ -83,3 +83,28 @@ function legaUltime(root){
   });
 }
 legaUltime();
+
+/* newsletter: ogni form .news iscrive l'email alla lista Mailchimp di Silvia.
+   Usa il modulo incorporato di Mailchimp (indirizzo pubblico, nessuna chiave nel sito).
+   Mailchimp manda poi la mail di conferma, se la lista ha il doppio consenso attivo. */
+const MAILCHIMP="https://sabbiearabe.us15.list-manage.com/subscribe/post?u=e94d3a0ec0f33ce0bad2379d8&id=a5ad3fb845&f_id=00f399e1f0";/* Mailchimp > Audience > Signup forms > Embedded forms: l'indirizzo in action="..." */
+function iscriviNewsletter(email){return new Promise((ok,ko)=>{
+  if(!MAILCHIMP)return ko(new Error("newsletter non collegata"));
+  const cb="mc"+Date.now()+Math.floor(Math.random()*1e4),tag=document.createElement("script");
+  const fine=()=>{delete window[cb];tag.parentNode&&tag.parentNode.removeChild(tag);clearTimeout(t)};
+  const t=setTimeout(()=>{fine();ko(new Error("nessuna risposta"))},12000);
+  window[cb]=r=>{fine();ok(r)};
+  tag.onerror=()=>{fine();ko(new Error("rete"))};
+  tag.src=MAILCHIMP.replace("/subscribe/post?","/subscribe/post-json?")+"&EMAIL="+encodeURIComponent(email)+"&b_e94d3a0ec0f33ce0bad2379d8_a5ad3fb845=&c="+cb;
+  document.head.appendChild(tag)})}
+$$("form.news").forEach(f=>f.addEventListener("submit",async e=>{e.preventDefault();
+  const nota=f.querySelector("small"),btn=f.querySelector("button"),mail=f.querySelector("input[type=email]");
+  btn.disabled=true;nota.textContent="Un momento…";
+  try{const r=await iscriviNewsletter(mail.value.trim());
+    const gia=/already|già/i.test(r.msg||"");
+    if(r.result==="success"||gia){
+      nota.textContent=gia?"Questa email è già iscritta: grazie!":"Grazie! Controlla la tua mail per confermare l'iscrizione.";
+      f.querySelector(".campo").hidden=true;f.dispatchEvent(new CustomEvent("iscritto"));
+    }else nota.textContent=(r.msg||"").replace(/<[^>]*>/g,"").replace(/^\d+\s*-\s*/,"").trim()||"Qualcosa non ha funzionato, riprova tra poco.";
+  }catch{nota.textContent="Qualcosa non ha funzionato, riprova tra poco."}
+  btn.disabled=false}));
