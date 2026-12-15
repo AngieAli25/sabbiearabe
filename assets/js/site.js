@@ -85,37 +85,13 @@ function legaUltime(root){
 legaUltime();
 
 /* newsletter: ogni form .news iscrive l'email alla lista Mailchimp di Silvia.
-   Usa il modulo incorporato di Mailchimp (indirizzo pubblico, nessuna chiave nel sito).
-   La lista non usa il doppio consenso: l'iscrizione vale subito, senza mail di conferma. */
+   La lista ha il reCAPTCHA attivo, che si risolve solo sulla pagina di Mailchimp:
+   "Iscriviti" apre quella pagina in una nuova scheda, con l'email gia' inserita. */
 const MAILCHIMP="https://sabbiearabe.us15.list-manage.com/subscribe/post?u=e94d3a0ec0f33ce0bad2379d8&id=a5ad3fb845&f_id=00f399e1f0";/* Mailchimp > Audience > Signup forms > Embedded forms: l'indirizzo in action="..." */
-function iscriviNewsletter(email){return new Promise((ok,ko)=>{
-  if(!MAILCHIMP)return ko(new Error("newsletter non collegata"));
-  const cb="mc"+Date.now()+Math.floor(Math.random()*1e4),tag=document.createElement("script");
-  const fine=()=>{delete window[cb];tag.parentNode&&tag.parentNode.removeChild(tag);clearTimeout(t)};
-  const t=setTimeout(()=>{fine();ko(new Error("nessuna risposta"))},12000);
-  window[cb]=r=>{fine();ok(r)};
-  tag.onerror=()=>{fine();ko(new Error("rete"))};
-  tag.src=MAILCHIMP.replace("/subscribe/post?","/subscribe/post-json?")+"&EMAIL="+encodeURIComponent(email)+"&b_e94d3a0ec0f33ce0bad2379d8_a5ad3fb845=&c="+cb;
-  document.head.appendChild(tag)})}
-$$("form.news").forEach(f=>f.addEventListener("submit",async e=>{e.preventDefault();
-  const nota=f.querySelector("small"),btn=f.querySelector("button"),mail=f.querySelector("input[type=email]");
-  btn.disabled=true;nota.textContent="Un momento…";
-  try{const r=await iscriviNewsletter(mail.value.trim());
-    const gia=/already|già/i.test(r.msg||"");
-    if(r.result==="success"||gia){
-      nota.textContent=gia?"Questa email è già iscritta: grazie!":"Grazie per l'iscrizione! Ci sentiamo alla prossima newsletter.";
-      f.querySelector(".campo").hidden=true;f.dispatchEvent(new CustomEvent("iscritto"));
-    }else if(/captcha/i.test(r.msg||"")){
-      /* Mailchimp a volte chiede di dimostrare di non essere un robot: si completa sulla sua pagina */
-      nota.textContent="Manca un ultimo passaggio: ";
-      const vai=document.createElement("button");vai.type="button";vai.className="news-vai";
-      vai.textContent="completa l'iscrizione su Mailchimp";
-      vai.addEventListener("click",()=>{
-        const m=document.createElement("form");m.method="post";m.action=MAILCHIMP;m.target="_blank";m.hidden=true;
-        for(const[k,v]of[["EMAIL",mail.value.trim()],["b_e94d3a0ec0f33ce0bad2379d8_a5ad3fb845",""]]){const i=document.createElement("input");i.name=k;i.value=v;m.appendChild(i)}
-        document.body.appendChild(m);m.submit();m.parentNode.removeChild(m);
-        nota.textContent="Completa l'iscrizione nella pagina di Mailchimp che si è aperta. Grazie!"});
-      nota.appendChild(vai);
-    }else nota.textContent=(r.msg||"").replace(/<[^>]*>/g,"").replace(/^\d+\s*-\s*/,"").trim()||"Qualcosa non ha funzionato, riprova tra poco.";
-  }catch{nota.textContent="Qualcosa non ha funzionato, riprova tra poco."}
-  btn.disabled=false}));
+$$("form.news").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();
+  const mail=f.querySelector("input[type=email]").value.trim(),m=document.createElement("form");
+  m.method="post";m.action=MAILCHIMP;m.target="_blank";m.hidden=true;
+  for(const[k,v]of[["EMAIL",mail],["b_e94d3a0ec0f33ce0bad2379d8_a5ad3fb845",""]]){const i=document.createElement("input");i.name=k;i.value=v;m.appendChild(i)}
+  document.body.appendChild(m);m.submit();m.parentNode.removeChild(m);
+  f.querySelector("small").textContent="Completa l'iscrizione nella pagina di Mailchimp che si \u00e8 aperta. Grazie!";
+  f.querySelector(".campo").hidden=true;f.dispatchEvent(new CustomEvent("iscritto"))}));

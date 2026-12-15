@@ -777,5 +777,3 @@ a.canale:hover{border-color:var(--indaco);background:#fff}
 .pop-dopo:hover{opacity:1}
 @media (max-width:700px){.pop-news{grid-template-columns:1fr}.pop-foto{height:150px}.pop-corpo{padding:32px 22px 28px}.pop-chiudi{top:12px;right:12px;background:rgba(29,43,69,.6);border-color:rgba(255,255,255,.6)}}
 @media (prefers-reduced-motion:reduce){.pop-news{transition:none}}
-.news .news-vai{background:none;border:0;padding:0;font:inherit;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.news small:has(.news-vai){opacity:.9}

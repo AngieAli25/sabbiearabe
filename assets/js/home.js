@@ -94,7 +94,7 @@ document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
   d.querySelector(".pop-dopo").addEventListener("click",chiudi);
   d.addEventListener("click",e=>{if(e.target===d)chiudi()});
   /* l'iscrizione la fa site.js; qui si reagisce solo quando e' andata a buon fine */
-  d.querySelector("#popNewsForm").addEventListener("iscritto",()=>{scrivi({iscritto:true});d.querySelector(".pop-dopo").hidden=true;setTimeout(chiudi,3500)});
+  d.querySelector("#popNewsForm").addEventListener("iscritto",()=>{scrivi({iscritto:true});d.querySelector(".pop-dopo").hidden=true;setTimeout(chiudi,4000)});
   /* anche l'iscrizione dal box in fondo alla pagina conta */
   document.querySelectorAll(".chiusura .news").forEach(f=>f.addEventListener("iscritto",()=>scrivi({iscritto:true})));
   setTimeout(()=>{if(document.querySelector("dialog[open]"))return;d.showModal();requestAnimationFrame(()=>d.classList.add("aperto"))},1500);
