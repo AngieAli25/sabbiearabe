@@ -176,7 +176,7 @@ def scheda(v):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=16">
+<link rel="stylesheet" href="assets/css/style.css?v=17">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -256,7 +256,7 @@ def scheda(v):
 {FOOTER}
 
 <script src="assets/js/viaggi.js"></script>
-<script src="assets/js/site.js?v=5"></script>
+<script src="assets/js/site.js?v=6"></script>
 <script src="assets/js/scheda.js"></script>
 </body>
 </html>

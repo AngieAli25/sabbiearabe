@@ -105,6 +105,17 @@ $$("form.news").forEach(f=>f.addEventListener("submit",async e=>{e.preventDefaul
     if(r.result==="success"||gia){
       nota.textContent=gia?"Questa email è già iscritta: grazie!":"Grazie per l'iscrizione! Ci sentiamo alla prossima newsletter.";
       f.querySelector(".campo").hidden=true;f.dispatchEvent(new CustomEvent("iscritto"));
+    }else if(/captcha/i.test(r.msg||"")){
+      /* Mailchimp a volte chiede di dimostrare di non essere un robot: si completa sulla sua pagina */
+      nota.textContent="Manca un ultimo passaggio: ";
+      const vai=document.createElement("button");vai.type="button";vai.className="news-vai";
+      vai.textContent="completa l'iscrizione su Mailchimp";
+      vai.addEventListener("click",()=>{
+        const m=document.createElement("form");m.method="post";m.action=MAILCHIMP;m.target="_blank";m.hidden=true;
+        for(const[k,v]of[["EMAIL",mail.value.trim()],["b_e94d3a0ec0f33ce0bad2379d8_a5ad3fb845",""]]){const i=document.createElement("input");i.name=k;i.value=v;m.appendChild(i)}
+        document.body.appendChild(m);m.submit();m.parentNode.removeChild(m);
+        nota.textContent="Completa l'iscrizione nella pagina di Mailchimp che si è aperta. Grazie!"});
+      nota.appendChild(vai);
     }else nota.textContent=(r.msg||"").replace(/<[^>]*>/g,"").replace(/^\d+\s*-\s*/,"").trim()||"Qualcosa non ha funzionato, riprova tra poco.";
   }catch{nota.textContent="Qualcosa non ha funzionato, riprova tra poco."}
   btn.disabled=false}));
